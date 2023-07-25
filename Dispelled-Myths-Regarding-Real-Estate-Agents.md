@@ -2,11 +2,11 @@
 
 [![](https://www.sjrealtor.homes/wp-content/themes/sjrealtor/images/featured1.jpg)](https://www.sjrealtor.homes/)
 
-Do you believe you know who your real estate agent is? Rethink that! Have you fallen victim to any of these widespread misunderstandings? Do these myths come to mind when searching for a [realtor near me](https://www.sjrealtor.homes/)?
+Do you believe you know who your real estate agent is? Rethink that! Have you fallen victim to any of these widespread misunderstandings? Do these myths come to mind when searching for a [**realtor near me**](https://www.sjrealtor.homes/)?
 
 **MYTH 1: Realtors Don't Put Much Effort into Earning Money**
 
-Like lawyers, Reading realtors have a terrible reputation because it's believed that they make a tonne of money with little effort. That is untrue!
+Like lawyers, **Reading realtors** have a terrible reputation because it's believed that they make a tonne of money with little effort. That is untrue!
 
 If your real estate agent works full-time and closes transactions all year, they earn every penny of that commission! So, if you're dealing with a seasoned, full-time agent with a successful track record, you can bet they take pleasure in it internally.
 
